@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 20px;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    font-weight: bold;
+}
+
+.logout {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.hero {
+    background: linear-gradient(135deg, #1e4ed8, #2563eb);
+    color: white;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.clock-card {
+    background: rgba(255,255,255,0.15);
+    padding: 20px 30px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.time {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.date {
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.section {
+    padding: 25px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    position: relative;
+}
+
+.icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.green { background: #dcfce7; color: #15803d; }
+.blue { background: #dbeafe; color: #1d4ed8; }
+.purple { background: #ede9fe; color: #6d28d9; }
+.red { background: #fee2e2; color: #b91c1c; }
+.orange { background: #ffedd5; color: #c2410c; }
+
+.badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: #e0e7ff;
+    color: #3730a3;
+    padding: 4px 8px;
+    border-radius: 8px;
+    font-size: 12px;
+}
